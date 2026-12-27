@@ -1,0 +1,6 @@
+{
+  "name": "FretBeat",
+  "description": "Ритм-игра в стиле Guitar Hero и Beat MP3 2.0: загружайте свои песни, а алгоритм автоматически создаст уровень с настройкой сложности, количества полос и длинных нот.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
